@@ -13,8 +13,11 @@ let age=21
 let islogging=false
 let state;
 
-//number =>2 to 53
-//bigint
+//number =>2 to  53
+
+ //Bigint   
+ console.log(typeof BigInt);//output- function
+
 //string =>
 //boolean =>true or false
 //null =>standolone value
@@ -27,6 +30,11 @@ console.log(typeof age);
 console.log(typeof islogging);
 console.log(typeof null);  //object
 console.log(typeof undefined);  //undefined
+
+console.log(typeof Symbol); //o-function
+
+
+
 
 
 
