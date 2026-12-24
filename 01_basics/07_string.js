@@ -3,7 +3,8 @@ const repocount=11;
 
 //console.log(name+ repocount+" done");  //old method
 
-console.log(`hello my name is ${name}and  repo is ${repocount}` ); //best method
+console.log(`hello my name is ${name}and  repo is ${repocount}` );
+//best method
 
 const gamename=new String('venkat-bhushan-code-rich');
 
