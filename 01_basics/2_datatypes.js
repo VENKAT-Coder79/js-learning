@@ -13,7 +13,7 @@ let age=21
 let islogging=false
 let state;
 
-//number =>2 to  53
+//number => range 2 to  53
 
  //Bigint   
  console.log(typeof BigInt);//output- function

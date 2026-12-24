@@ -6,7 +6,7 @@ accountCity="Patna"
 let accountState;  //memory value-undefined
 
 /*
-prefer not to use var
+prefer not to use 'var'
 because of the issue in block scope and functional scope
 */
 

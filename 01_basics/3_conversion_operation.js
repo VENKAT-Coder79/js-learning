@@ -36,7 +36,7 @@ let score=69;
 
 
 /*************************operations*************** */
-console.log(2+2);
+console.log("math",2+2); //
 
 let str1="venktesh";
 let str2=" bhushan";

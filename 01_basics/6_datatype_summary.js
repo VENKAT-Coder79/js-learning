@@ -2,7 +2,7 @@
 //1) primitive
 
 //7 types
-//string,number,boolean,null,undefined,symbol,bigint
+//string, number ,boolean, null, //undefined, symbol, bigint
 
 // const score=100;
 // const value=100.3;
