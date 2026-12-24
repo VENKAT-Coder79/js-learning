@@ -10,7 +10,7 @@ const dc=["batman","flash","hulk","luck"];
 
 
 //better method and popular
-// const allheros=[...myheros,...dc];     // use 3 dots i.e ...(nane of array)
+// const allheros=[...myheros,...dc];     // use 3 dots i.e ...(name of array)
 // console.log(allheros);        
 //['superman','spider','ironman','batman','flash','hulk','luck']
 
