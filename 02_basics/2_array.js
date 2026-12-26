@@ -9,7 +9,7 @@ const dc=["batman","flash","hulk","luck"];
 // console.log(myheros[3][1]);
 
 
-//better method and popular
+//+++++++++++better method and popular+++++++++/
 // const allheros=[...myheros,...dc];     // use 3 dots i.e ...(name of array)
 // console.log(allheros);        
 //['superman','spider','ironman','batman','flash','hulk','luck']
