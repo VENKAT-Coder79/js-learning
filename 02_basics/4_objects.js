@@ -46,9 +46,24 @@ const users=[
 ]
 //console.log(users[1].email);
 
-console.log(tinderuser);
-console.log(Object.keys(tinderuser));
-console.log(Object.values(tinderuser));
-console.log(Object.entries(tinderuser));
+// console.log(tinderuser);
+// console.log(Object.keys(tinderuser));
+// console.log(Object.values(tinderuser));
+// console.log(Object.entries(tinderuser));
 
-console.log(tinderuser.hasOwnProperty('islogged')); //true ,it present in this or not
+//console.log(tinderuser.hasOwnProperty('islogged')); //true ,it present in this or not
+
+
+const course = {
+    coursename:"js-hindi",
+    prince:"1999",
+    courseinstructor:"hitesh"
+}
+//console.log(course.courseinstructor);//hitesh    //old method
+//const {courseinstructor}=course;
+const {courseinstructor:teacher}=course;  //change name to teacher
+//console.log(courseinstructor);  //hitesh
+console.log(teacher);  //hitesh   ,line 64]
+
+
+
