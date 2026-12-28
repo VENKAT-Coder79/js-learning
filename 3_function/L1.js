@@ -20,7 +20,7 @@ function islogged(username){
 //console.log(islogged(""));  //blank space
 //console.log(islogged());  //undefined
 
-//function prices(...num1){
+//function prices(...num1){   // use of rest operator
     //return num1;
 //}
 // console.log(prices(200)); //valid for 1 input,what if multiples see line 26
